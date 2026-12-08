@@ -1,7 +1,7 @@
-# 👋 Hello, I'm Ujwala Reddy
+# 👋 Hello, I'm Ujvwala Reddy
 
 ## 🎓 About Me
-- 2nd-year Computer Science & Engineering student  
+- 3rd-year Computer Science & Engineering student  
 - 💃 Completed Arangetram – Classical Dance Performer  
 - 🗣️ Confident speaker and communicator  
 - 🌱 Currently learning Python, HTML, CSS, and Web Development  
